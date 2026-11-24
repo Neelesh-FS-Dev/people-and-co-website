@@ -355,7 +355,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .moments { align-items: center; }
 .reel { margin: 0; position: relative; width: min(100%, 360px); }
 .reel__frame { aspect-ratio: 9 / 16; overflow: hidden; background: var(--espresso-2); border-radius: 50% 50% 0 0 / 14% 14% 0 0; }
-.reel__frame video, .reel__frame img { width: 100%; height: 100%; object-fit: cover; }
+.reel__frame video, .reel__frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.reel__poster { z-index: 0; }
+.reel__frame video { z-index: 1; }
 .reel__toggle {
   position: absolute; left: var(--s4); bottom: var(--s4); background: rgba(23, 19, 15, 0.82); color: var(--fg-dark);
   border: 1px solid var(--line-dark); min-height: 40px; padding: 0 var(--s4); cursor: pointer;
@@ -634,3 +636,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 
 .visit__img { width: min(100%, 360px); aspect-ratio: 4 / 5; object-fit: cover; border-radius: 50% 50% 0 0 / 30% 30% 0 0; margin-bottom: var(--s6); }
+
+@media (max-width: 959px) {
+  .reserve__shade { background: linear-gradient(to top, rgba(23, 19, 15, 0.94) 0%, rgba(23, 19, 15, 0.82) 60%, rgba(23, 19, 15, 0.65) 100%); }
+}

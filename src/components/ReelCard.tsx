@@ -36,6 +36,8 @@ export default function ReelCard({ className = '' }: Props) {
     <figure className={`reel ${className}`.trim()}>
       <div className="reel__frame">
         {canPlay ? (
+          <>
+          <img className="reel__poster" src={reel.poster} alt="" aria-hidden="true" width={720} height={1280} />
           <video
             ref={video}
             src={reel.video}
@@ -46,6 +48,7 @@ export default function ReelCard({ className = '' }: Props) {
             preload="metadata"
             aria-label={reel.alt}
           />
+          </>
         ) : (
           <img src={reel.poster} alt={reel.alt} width={720} height={1280} />
         )}
