@@ -204,7 +204,7 @@ export default function Reservations() {
           </div>
 
           <aside className="visit" aria-labelledby="visit-title">
-            <img {...img('canopy', '(min-width: 900px) 35vw, 100vw')} alt="" loading="lazy" className="visit__img" />
+            <img {...img('signboard', '(min-width: 960px) 30vw, 90vw')} alt="" loading="lazy" className="visit__img" />
             <h2 id="visit-title" className="display display--md">Visit us</h2>
             <dl className="visit__list">
               <dt>Location</dt>
