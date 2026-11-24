@@ -34,7 +34,7 @@ Regenerate with `cwebp -q 78 -metadata none -resize <width> 0 <source> -o <outpu
 - No official logo file was supplied. The wordmark is typeset and the arch mark is a simple SVG.
 - No Instagram PDF, official menu, verified address, opening hours or booking system was supplied. These are shown as "to be confirmed".
 - No walkthrough video loop. Every supplied video has baked-in promotional text overlays, so the hero uses a still with a slow zoom.
-- Lenis, shadcn/ui, React Bits and Three.js were not used. Native dialogs, CSS and IntersectionObserver cover the needs.
+- shadcn/ui, React Bits and Three.js were not used. Lenis handles smooth scrolling (disabled for reduced motion). Native dialogs, CSS and IntersectionObserver cover the rest.
 
 ## Quality checks
 
