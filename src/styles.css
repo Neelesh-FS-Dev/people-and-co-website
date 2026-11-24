@@ -294,7 +294,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .mood--after { background: var(--espresso); color: var(--fg-dark); }
 .mood__controls { display: flex; gap: clamp(20px, 4vw, 56px); margin-top: 2.6rem; flex-wrap: wrap; }
 .mood__button {
-  background: none; border: 0; padding: 6px 0; cursor: pointer; color: inherit; opacity: 0.55;
+  background: none; border: 0; padding: 6px 0; cursor: pointer; color: inherit; opacity: 0.72;
   font-family: var(--serif); font-size: clamp(1.5rem, 2.6vw, 2.2rem); line-height: 1;
   border-bottom: 1px solid transparent; transition: opacity 300ms var(--ease), border-color 300ms var(--ease);
 }

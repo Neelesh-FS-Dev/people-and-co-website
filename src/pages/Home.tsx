@@ -148,7 +148,9 @@ export default function Home() {
               <p className="eyebrow">Elevated bites</p>
               <h2 id="food-title" className="display display--xl">Good food. Better together.</h2>
               <p className="lede">Plates made for sharing, set down in the middle of the table.</p>
-              <Link to="/menu" className="btn btn--primary">View Menu</Link>
+              <div className="cta-row">
+                <Link to="/menu" className="btn btn--primary">View Menu</Link>
+              </div>
             </Reveal>
             <Reveal mask className="bites__a">
               <img {...img('sushi', '(min-width: 900px) 40vw, 90vw')} alt={img('sushi').alt} loading="lazy" />

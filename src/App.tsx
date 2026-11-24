@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect } from 'react';
 import { Route, Routes, useLocation, useNavigationType } from 'react-router-dom';
 import Footer from './components/Footer';
 import Header from './components/Header';
+import ErrorBoundary from './components/ErrorBoundary';
 import Home from './pages/Home';
 import { jumpTo, startSmoothScroll } from './lib/smoothScroll';
 
@@ -36,22 +37,25 @@ function NotFound() {
 
 export default function App() {
   useEffect(() => startSmoothScroll(), []);
+  const { pathname } = useLocation();
 
   return (
     <>
       <a className="skip-link" href="#main">Skip to content</a>
       <ScrollOnNavigate />
       <Header />
-      <Suspense fallback={<div className="route-loading" aria-busy="true" />}>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/the-space" element={<Space />} />
-          <Route path="/menu" element={<Menu />} />
-          <Route path="/gallery" element={<Gallery />} />
-          <Route path="/reservations" element={<Reservations />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </Suspense>
+      <ErrorBoundary resetKey={pathname}>
+        <Suspense fallback={<div className="route-loading" aria-busy="true" />}>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/the-space" element={<Space />} />
+            <Route path="/menu" element={<Menu />} />
+            <Route path="/gallery" element={<Gallery />} />
+            <Route path="/reservations" element={<Reservations />} />
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </Suspense>
+      </ErrorBoundary>
       <Footer />
     </>
   );
