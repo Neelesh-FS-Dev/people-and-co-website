@@ -30,3 +30,17 @@ public/media/**/*.jpg
 public/media/**/*.jpeg
 public/media/**/*.png
 public/media/**/*.gif
+
+# Deployment and tooling output
+.vercel/
+.vite/
+*.tsbuildinfo
+
+# Test output
+playwright-report/
+test-results/
+blob-report/
+coverage/
+
+# Local environment overrides
+.env*.local
