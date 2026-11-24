@@ -1,6 +1,32 @@
+# Dependencies and build output
 node_modules/
 dist/
-screens/
+
+# Local tooling and logs
 *.log
 .playwright-mcp/
 .DS_Store
+.env
+.env.*
+!.env.example
+
+# Lockfiles: this project uses npm (package-lock.json only)
+yarn.lock
+pnpm-lock.yaml
+
+# Review screenshots and scratch output (not deliverables)
+screens/
+inv/
+
+# Raw and source media never belong in git. Only web-ready WebP and MP4 in public/media are tracked.
+raw/
+originals/
+source-media/
+*.heic
+*.HEIC
+*.mov
+*.MOV
+public/media/**/*.jpg
+public/media/**/*.jpeg
+public/media/**/*.png
+public/media/**/*.gif
