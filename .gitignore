@@ -1,0 +1,6 @@
+node_modules/
+dist/
+screens/
+*.log
+.playwright-mcp/
+.DS_Store
