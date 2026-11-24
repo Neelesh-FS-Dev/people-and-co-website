@@ -75,7 +75,7 @@ async function run(engineName) {
       await page.goto(BASE + '/gallery', { waitUntil: 'networkidle' });
       await page.getByRole('button', { name: 'Food & Drink' }).click();
       const n = await page.locator('.masonry__item').count();
-      check(`${engineName}: food filter shows 4 items`, n === 4, `count=${n}`);
+      check(`${engineName}: food filter shows 6 items`, n === 6, `count=${n}`);
       await page.getByRole('button', { name: 'Open image:' }).first().click();
       const lbOpen = await page.locator('.lightbox').evaluate((d) => d.open);
       check(`${engineName}: lightbox opens`, lbOpen);

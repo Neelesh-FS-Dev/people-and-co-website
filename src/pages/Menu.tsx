@@ -8,9 +8,8 @@ interface Item { id: MediaId; caption: string }
 // The official menu was not supplied. These are previously featured photographs only.
 // No dish names, prices, ingredients or availability are shown.
 const food: Item[] = [
-  { id: 'sushiBoard', caption: 'Rolls on a wooden board' },
+  { id: 'sushiBoard', caption: 'Rolls and dumplings on a wooden board' },
   { id: 'dumplings', caption: 'Steamed, herbed, served warm' },
-  { id: 'tray', caption: 'Golden bites with pickled onion' },
   { id: 'sushi', caption: 'Rolls with a warm glaze' },
 ];
 

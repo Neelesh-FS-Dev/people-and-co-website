@@ -248,7 +248,7 @@ export default function Home() {
                 <div className="frame frame--portrait">
                   <img {...img('sushiBoard', '(min-width: 960px) 46vw, 92vw')} loading="lazy" />
                 </div>
-                <figcaption>Rolls on a wooden board</figcaption>
+                <figcaption>Rolls and dumplings on a wooden board</figcaption>
               </figure>
             </Reveal>
             <Reveal mask className="bites__b">
@@ -262,9 +262,9 @@ export default function Home() {
             <Reveal mask className="bites__c">
               <figure className="media">
                 <div className="frame frame--square">
-                  <img {...img('tray', '(min-width: 960px) 26vw, 60vw')} loading="lazy" />
+                  <img {...img('sushi', '(min-width: 960px) 26vw, 60vw')} loading="lazy" />
                 </div>
-                <figcaption>Golden bites with pickled onion</figcaption>
+                <figcaption>Rolls with a warm glaze</figcaption>
               </figure>
             </Reveal>
           </div>

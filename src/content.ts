@@ -22,7 +22,7 @@ export const nav = [
 
 export type MediaId =
   | 'canopy' | 'signboard' | 'grotto' | 'corridor' | 'bar' | 'niche' | 'lamp' | 'cave'
-  | 'tray' | 'dumplings' | 'cocktailSushi' | 'cocktailHand' | 'sushi' | 'sushiBoard'
+  | 'dumplings' | 'cocktailSushi' | 'cocktailHand' | 'sushi' | 'sushiBoard'
   | 'evening' | 'lounge' | 'yellowMoon' | 'facade' | 'chandelier';
 
 interface MediaEntry {
@@ -50,10 +50,8 @@ const media: Record<MediaId, MediaEntry> = {
     alt: 'Two glasses on a wooden table in front of a lit wall niche with bottles' },
   lamp: { base: 'lamp', widths: [600, 1200], group: 'space',
     alt: 'Hanging glass lamps among trailing leaves, set against a warm plaster wall' },
-  cave: { base: 'cave', widths: [600, 1200], group: 'space',
+  cave: { base: 'cave', widths: [600, 1200], group: 'after', people: true,
     alt: 'Sculpted cave-style dining room with pendant lanterns and warm light' },
-  tray: { base: 'tray', widths: [600, 1200], group: 'food',
-    alt: 'Plate of golden fried bites with pickled onion on a wooden board' },
   dumplings: { base: 'dumplings', widths: [600, 1200, 1920], group: 'food',
     alt: 'Steamed dumplings with herb garnish on a glazed stone-style plate' },
   cocktailSushi: { base: 'cocktail-sushi', widths: [600, 1200, 1920], group: 'food',
@@ -62,8 +60,8 @@ const media: Record<MediaId, MediaEntry> = {
     alt: 'Hand holding a pale cocktail glass with a mint sprig' },
   sushi: { base: 'sushi', widths: [600, 1200, 1920], group: 'food',
     alt: 'Sushi rolls with a glossy warm sauce on a wooden board' },
-  sushiBoard: { base: 'sushi-board', widths: [600, 1200, 1920], group: 'food',
-    alt: 'Sushi rolls with a warm glaze and a fresh garnish on a wooden board' },
+  sushiBoard: { base: 'sushi-board', widths: [600, 1200], group: 'food',
+    alt: 'Sushi rolls and steamed dumplings in a bowl on a wooden board' },
   evening: { base: 'evening', widths: [600, 1200, 1920], group: 'after', people: true,
     alt: 'Evening pathway with a warm LED-lit stone floor, carved branch railings and lanterns overhead' },
   lounge: { base: 'lounge', widths: [600, 1200, 1920], group: 'people', people: true,
@@ -115,7 +113,7 @@ export function groupOf(id: MediaId): MediaEntry['group'] {
 export const galleryIds: MediaId[] = [
   'canopy', 'signboard', 'facade', 'grotto', 'corridor', 'lamp', 'cave', 'bar',
   'chandelier', 'lounge', 'evening', 'yellowMoon', 'niche', 'cocktailHand', 'cocktailSushi',
-  'sushi', 'sushiBoard', 'dumplings', 'tray',
+  'sushi', 'sushiBoard', 'dumplings',
 ];
 
 export const reel = {

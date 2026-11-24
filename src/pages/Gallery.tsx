@@ -29,9 +29,8 @@ const captions: Partial<Record<MediaId, string>> = {
   cocktailHand: 'Cocktail, poured for the table',
   cocktailSushi: 'Red serve beside the rolls',
   sushi: 'Rolls with a warm glaze',
-  sushiBoard: 'Rolls on a wooden board',
+  sushiBoard: 'Rolls and dumplings on a wooden board',
   dumplings: 'Steamed, herbed, served warm',
-  tray: 'Golden bites with pickled onion',
 };
 
 export default function Gallery() {

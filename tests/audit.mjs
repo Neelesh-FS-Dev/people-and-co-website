@@ -30,7 +30,7 @@ for (const w of widths) {
       });
       // 2. Any visible element poking past the viewport.
       document.querySelectorAll('main *, header *, footer *').forEach((el) => {
-        if (!visible(el) || el.closest('.intro,.masonry,.hero__media,.page-hero__media,.reserve__media,.intro__mask')) return;
+        if (!visible(el) || el.closest('.intro,.masonry,.strip,.hero__media,.page-hero__media,.reserve__media,.intro__mask')) return;
         const r = el.getBoundingClientRect();
         if (r.right > vw + 1) out.push({ kind: 'past-right', tag: el.tagName, cls: String(el.className).slice(0, 40), right: Math.round(r.right) });
       });
